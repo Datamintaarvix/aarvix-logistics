@@ -10,7 +10,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@aarvix/shared": "*",
     "@hookform/resolvers": "^3.9.0",
     "clsx": "^2.1.1",
     "leaflet": "^1.9.4",
