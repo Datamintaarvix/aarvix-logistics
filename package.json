@@ -1,0 +1,14 @@
+{
+  "name": "aarvix-transport-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix aarvix-logistics/aarvix-logistics run dev",
+    "dev:web": "npm --prefix aarvix-logistics/aarvix-logistics run dev:web",
+    "dev:mobile": "npm --prefix aarvix-logistics/aarvix-logistics run dev:mobile",
+    "build": "npm --prefix aarvix-logistics/aarvix-logistics run build:web",
+    "build:web": "npm --prefix aarvix-logistics/aarvix-logistics run build:web",
+    "build:shared": "npm --prefix aarvix-logistics/aarvix-logistics run build:shared",
+    "typecheck": "npm --prefix aarvix-logistics/aarvix-logistics run typecheck"
+  }
+}
