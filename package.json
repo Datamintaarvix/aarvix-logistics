@@ -1,14 +1,22 @@
 {
-  "name": "aarvix-transport-root",
+  "name": "aarvix-transport-monorepo",
   "version": "1.0.0",
   "private": true,
+  "description": "AARVIX TRANSPORT — Master Monorepo for Lorry Booking & Logistics Management Platform",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
   "scripts": {
-    "dev": "npm --prefix aarvix-logistics/aarvix-logistics run dev",
-    "dev:web": "npm --prefix aarvix-logistics/aarvix-logistics run dev:web",
-    "dev:mobile": "npm --prefix aarvix-logistics/aarvix-logistics run dev:mobile",
-    "build": "npm --prefix aarvix-logistics/aarvix-logistics run build:web",
-    "build:web": "npm --prefix aarvix-logistics/aarvix-logistics run build:web",
-    "build:shared": "npm --prefix aarvix-logistics/aarvix-logistics run build:shared",
-    "typecheck": "npm --prefix aarvix-logistics/aarvix-logistics run typecheck"
+    "dev": "npm run dev:web",
+    "dev:web": "npm run dev --workspace=@aarvix/web",
+    "dev:mobile": "npm run web --workspace=@aarvix/mobile",
+    "build": "npm run build:shared && npm run build:web",
+    "build:web": "npm run build:shared && npm run build --workspace=@aarvix/web",
+    "build:shared": "npm run build --workspace=@aarvix/shared",
+    "typecheck": "npm run typecheck --workspace=@aarvix/shared && npm run typecheck --workspace=@aarvix/web"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
   }
 }
